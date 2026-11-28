@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>ZENVY — Everyday, Elevated</title>
+  <meta name="description" content="Discover everyday style at ZENVY. Explore our latest clothing collection.">
+  <style>
+    :root{--ink:#171717;--muted:#777;--cream:#f7f5f0;--line:#e8e5df;--accent:#b58b62}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+    a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+    .announcement{background:#171717;color:#fff;text-align:center;padding:10px 14px;font-size:11px;letter-spacing:1.5px}
+    header{height:76px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+    .logo{font-size:27px;font-weight:800;letter-spacing:5px}.nav{display:flex;gap:30px;font-size:12px;letter-spacing:1px;text-transform:uppercase}.nav a:hover{color:var(--accent)}
+    .header-actions{display:flex;gap:18px;font-size:13px}.menu{display:none;border:0;background:none;font-size:23px}
+    .hero{min-height:590px;background:linear-gradient(90deg,rgba(0,0,0,.58),rgba(0,0,0,.08)),linear-gradient(135deg,#b8aa9b,#6c6259 55%,#292522);display:flex;align-items:center;padding:8%;color:#fff}
+    .hero-copy{max-width:540px}.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;margin-bottom:20px}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.02;margin:0 0 20px;letter-spacing:-2px}.hero p{font-size:15px;line-height:1.8;color:#eee;max-width:430px;margin-bottom:30px}
+    .btn{display:inline-block;background:#fff;color:#171717;padding:15px 25px;border:1px solid #fff;font-size:11px;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase;transition:.2s}.btn:hover{background:transparent;color:#fff}
+    section{padding:78px 6%}.section-head{text-align:center;margin-bottom:38px}.section-head small{font-size:10px;letter-spacing:2.5px;color:var(--accent);text-transform:uppercase}.section-head h2{font-size:31px;margin:12px 0 10px;letter-spacing:-.5px}.section-head p{font-size:13px;color:var(--muted)}
+    .categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.category{height:300px;background:linear-gradient(145deg,#d9d0c4,#766c61);display:flex;align-items:end;padding:24px;color:#fff;position:relative;overflow:hidden}.category:nth-child(2){background:linear-gradient(145deg,#c5c0b8,#5b5550)}.category:nth-child(3){background:linear-gradient(145deg,#c6b8a8,#7a6252)}.category:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.48),transparent 65%)}.category div{position:relative}.category h3{font-size:24px;margin:0 0 8px}.category span{font-size:10px;letter-spacing:2px;text-transform:uppercase}
+    .products{background:var(--cream)}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product-card{background:#fff}.product-image{height:260px;background:linear-gradient(145deg,#e6e1d9,#bdb4a8);display:flex;align-items:center;justify-content:center;color:#82786d;font-size:11px;letter-spacing:1px}.product-card:nth-child(2) .product-image{background:linear-gradient(145deg,#ddd8d1,#a49a8e)}.product-card:nth-child(3) .product-image{background:linear-gradient(145deg,#d9d4cc,#aaa49b)}.product-card:nth-child(4) .product-image{background:linear-gradient(145deg,#e3ddd4,#b9aa9c)}.product-info{padding:15px}.product-info h3{font-size:13px;margin:0 0 7px}.product-info p{font-size:12px;color:var(--muted);margin:0}.tag{font-size:9px;letter-spacing:1.5px;color:var(--accent);text-transform:uppercase;margin-bottom:8px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}.about-art{height:350px;background:linear-gradient(135deg,#cfc4b6,#6c6259);display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;letter-spacing:3px}.about h2{font-size:34px;margin:12px 0}.about p{font-size:14px;line-height:1.9;color:var(--muted)}.text-link{display:inline-block;margin-top:12px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;border-bottom:1px solid;padding-bottom:7px}
+    .newsletter{background:#1b1b1b;color:#fff;text-align:center}.newsletter p{color:#bbb;font-size:13px}.subscribe{display:flex;max-width:440px;margin:25px auto 0}.subscribe input{flex:1;min-width:0;padding:15px;border:1px solid #555;background:transparent;color:#fff;outline:none}.subscribe button{padding:0 20px;background:#fff;border:1px solid #fff;font-size:10px;letter-spacing:1px}
+    footer{padding:45px 6% 25px;background:#111;color:#fff}.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:35px}.footer-brand p{font-size:12px;color:#aaa;max-width:260px;line-height:1.7}.footer-links{display:flex;gap:60px}.footer-links h4{font-size:11px;letter-spacing:1px;text-transform:uppercase}.footer-links a{display:block;color:#aaa;font-size:12px;margin:12px 0}.copyright{border-top:1px solid #333;padding-top:20px;color:#888;font-size:10px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    #notice{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#171717;color:#fff;padding:13px 18px;font-size:12px;display:none;z-index:10}
+    @media(max-width:800px){header{height:65px}.nav{gap:13px;font-size:10px}.product-grid{grid-template-columns:repeat(2,1fr)}.product-image{height:220px}.hero{min-height:520px}.categories{gap:10px}.category{height:230px;padding:15px}.category h3{font-size:19px}.about{gap:25px}.about-art{height:290px}}
+    @media(max-width:560px){header{padding:0 5%}.logo{font-size:22px}.nav{display:none}.menu{display:block}.header-actions{gap:12px}.hero{min-height:490px;padding:9% 7%}.hero h1{font-size:48px}section{padding:58px 5%}.categories{grid-template-columns:1fr}.category{height:210px}.product-grid{gap:10px}.product-image{height:190px}.product-info{padding:12px}.about{grid-template-columns:1fr}.about-art{height:230px}.footer-links{gap:35px}.subscribe button{padding:0 12px}}
+  </style>
+</head>
+<body>
+  <div class="announcement">WELCOME TO ZENVY · EVERYDAY STYLE, MADE SIMPLE</div>
+  <header>
+    <button class="menu" aria-label="Open menu" onclick="document.querySelector('.nav').style.display=document.querySelector('.nav').style.display==='flex'?'none':'flex'">☰</button>
+    <a class="logo" href="#">ZENVY</a>
+    <nav class="nav"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="header-actions"><a href="#shop">Search</a><a href="#contact">Bag (0)</a></div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy"><div class="eyebrow">New season · New energy</div><h1>Everyday,<br>elevated.</h1><p>Discover simple, confident style made for the way you live. Explore the ZENVY collection and find your next favourite look.</p><a class="btn" href="#shop">Explore collection</a></div>
+    </section>
+    <section id="collections">
+      <div class="section-head"><small>Find your style</small><h2>Shop by collection</h2><p>Easy pieces. Timeless looks. Your kind of style.</p></div>
+      <div class="categories"><a class="category" href="#shop"><div><h3>For Him</h3><span>Explore collection ↗</span></div></a><a class="category" href="#shop"><div><h3>For Her</h3><span>Explore collection ↗</span></div></a><a class="category" href="#shop"><div><h3>Everyday Essentials</h3><span>Explore collection ↗</span></div></a></div>
+    </section>
+    <section class="products" id="shop">
+      <div class="section-head"><small>The ZENVY edit</small><h2>Featured products</h2><p>Your products will appear here. Add photos, names and prices when you're ready.</p></div>
+      <div class="product-grid">
+        <article class="product-card"><div class="product-image">PRODUCT IMAGE 01</div><div class="product-info"><div class="tag">New arrival</div><h3>Product name</h3><p>Price — Add details</p></div></article>
+        <article class="product-card"><div class="product-image">PRODUCT IMAGE 02</div><div class="product-info"><div class="tag">Featured</div><h3>Product name</h3><p>Price — Add details</p></div></article>
+        <article class="product-card"><div class="product-image">PRODUCT IMAGE 03</div><div class="product-info"><div class="tag">Bestseller</div><h3>Product name</h3><p>Price — Add details</p></div></article>
+        <article class="product-card"><div class="product-image">PRODUCT IMAGE 04</div><div class="product-info"><div class="tag">Coming soon</div><h3>Product name</h3><p>Price — Add details</p></div></article>
+      </div>
+    </section>
+    <section class="about" id="about"><div class="about-art">ZENVY · YOUR EVERYDAY BRAND</div><div><div class="tag">A little about us</div><h2>Style that feels like you.</h2><p>ZENVY is about making everyday dressing feel effortless. We believe great style starts with pieces you feel comfortable and confident wearing.</p><p>We're building our collection one thoughtful piece at a time. Stay connected to see what's coming next.</p><a class="text-link" href="#contact">Get in touch ↗</a></div></section>
+    <section class="newsletter" id="contact"><div class="section-head"><small>Stay in the loop</small><h2>Be first to know.</h2><p>Get updates when new ZENVY pieces arrive.</p></div><form class="subscribe" onsubmit="event.preventDefault();document.getElementById('notice').style.display='block';document.getElementById('notice').textContent='Thanks! Newsletter signup is a demo for now.';setTimeout(()=>document.getElementById('notice').style.display='none',3000)"><input type="email" placeholder="Your email address" required><button type="submit">SUBSCRIBE</button></form></section>
+  </main>
+  <footer><div class="footer-top"><div class="footer-brand"><a class="logo" href="#">ZENVY</a><p>Everyday style, made simple. Thanks for visiting our store.</p></div><div class="footer-links"><div><h4>Explore</h4><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#about">Our story</a></div><div><h4>Help</h4><a href="#contact">Contact</a><a href="#contact">FAQs</a><a href="#contact">Shipping info</a></div></div></div><div class="copyright"><span>© 2026 ZENVY. All rights reserved.</span><span>Instagram · Facebook · TikTok</span></div></footer>
+  <div id="notice"></div>
+</body>
+</html>
